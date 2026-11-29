@@ -1,38 +1,5 @@
 {
- "generated_at": "2026-11-29T00:24:54+00:00",
- "count": 2,
- "markets": [
-  {
-   "id": "7288834",
-   "question": "Will Bitcoin reach $62,500 in November?",
-   "slug": "will-bitcoin-reach-62pt5k-in-november-2026-from-november-23",
-   "url": "https://polymarket.com/event/will-bitcoin-reach-62pt5k-in-november-2026-from-november-23",
-   "yes_price": 0.155,
-   "volume_24h": 78945.861553,
-   "volume": 372875.593446,
-   "end_date": "2026-12-01T05:00:00Z",
-   "lat": 37.7749,
-   "lng": -122.4194,
-   "region": "Bitcoin (SF proxy)",
-   "category": "",
-   "yes_price_6h_ago": 0.175,
-   "delta_6h": -0.02
-  },
-  {
-   "id": "7411764",
-   "question": "Will Bitcoin dip to $57,000 on November 28?",
-   "slug": "will-bitcoin-dip-to-57k-on-november-28-2026",
-   "url": "https://polymarket.com/event/will-bitcoin-dip-to-57k-on-november-28-2026",
-   "yes_price": 0.0135,
-   "volume_24h": 125931.70958499999,
-   "volume": 125931.70958499999,
-   "end_date": "2026-11-29T05:00:00Z",
-   "lat": 37.7749,
-   "lng": -122.4194,
-   "region": "Bitcoin (SF proxy)",
-   "category": "",
-   "yes_price_6h_ago": 0.031,
-   "delta_6h": -0.0175
-  }
- ]
+ "generated_at": "2026-11-29T08:35:20+00:00",
+ "count": 0,
+ "markets": []
 }
