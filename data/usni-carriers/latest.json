@@ -1,48 +1,40 @@
 {
- "as_of": "2026-11-02",
- "fetched_at": "2026-11-25T18:19:22+00:00",
- "source_url": "https://news.usni.org/2026/11/02/usni-news-fleet-and-marine-tracker-nov-2-2026",
- "image_url": "https://news.usni.org/wp-content/uploads/2026/11/FT_11_02_26-1.jpg",
- "count": 9,
+ "as_of": "2026-11-09",
+ "fetched_at": "2026-12-03T09:39:55+00:00",
+ "source_url": "https://news.usni.org/2026/11/09/usni-news-fleet-and-marine-tracker-nov-9-2026",
+ "image_url": "https://news.usni.org/wp-content/uploads/2026/11/FT_11_9_26.jpg",
+ "count": 7,
  "vessels": [
-  {
-   "name": "USS Ronald Reagan (CVN-76)",
-   "type": "carrier",
-   "region": "Western Pacific",
-   "lat": 35.0,
-   "lng": 138.0,
-   "status": "deployed"
-  },
-  {
-   "name": "USS Dwight D. Eisenhower (CVN-69)",
-   "type": "carrier",
-   "region": "Norfolk, Va.",
-   "lat": 36.9,
-   "lng": -76.3,
-   "status": "homeport"
-  },
   {
    "name": "USS Nimitz (CVN-68)",
    "type": "carrier",
-   "region": "Western Pacific",
-   "lat": 35.0,
-   "lng": 138.0,
+   "region": "North Atlantic",
+   "lat": 39.0,
+   "lng": -75.0,
+   "status": "homeport"
+  },
+  {
+   "name": "George H.W. Bush CSG",
+   "type": "carrier",
+   "region": "Mediterranean Sea",
+   "lat": 37.0,
+   "lng": 15.0,
    "status": "deployed"
   },
   {
    "name": "George Washington CSG",
    "type": "carrier",
-   "region": "Western Pacific",
-   "lat": 35.0,
-   "lng": 138.0,
+   "region": "Mediterranean Sea",
+   "lat": 37.0,
+   "lng": 15.0,
    "status": "deployed"
   },
   {
-   "name": "George H.W. Bush CSG",
-   "type": "carrier",
+   "name": "Boxer ARG",
+   "type": "amphib",
    "region": "Western Pacific",
-   "lat": 35.0,
-   "lng": 138.0,
+   "lat": 10.0,
+   "lng": 120.0,
    "status": "deployed"
   },
   {
@@ -56,25 +48,17 @@
   {
    "name": "Makin Island ARG",
    "type": "amphib",
-   "region": "Yokosuka, Japan",
-   "lat": 35.0,
-   "lng": 139.0,
+   "region": "Western Pacific",
+   "lat": 10.0,
+   "lng": 120.0,
    "status": "deployed"
   },
   {
    "name": "Theodore Roosevelt CSG",
    "type": "carrier",
    "region": "Western Pacific",
-   "lat": 35.0,
-   "lng": 138.0,
-   "status": "deployed"
-  },
-  {
-   "name": "Boxer ARG",
-   "type": "amphib",
-   "region": "Western Pacific",
-   "lat": 35.0,
-   "lng": 138.0,
+   "lat": 10.0,
+   "lng": 120.0,
    "status": "deployed"
   }
  ]
