@@ -1,8 +1,48 @@
 {
- "generated_at": "2026-12-06T13:21:30+00:00",
- "count": 76,
+ "generated_at": "2026-12-06T22:45:31+00:00",
+ "count": 80,
  "source_url": "https://www.ukmto.org/recent-incidents",
  "incidents": [
+  {
+   "number": 234,
+   "type": "Attack",
+   "severity": "high",
+   "date": "6 December 2026",
+   "region": "Khor Fakkan",
+   "lat": 25.3389,
+   "lng": 56.3553,
+   "body": "UKMTO has received a report of an incident 13NM east of Khor Fakkan, UAE. The\nCompany Security Officer reported that a Tanker was struck by an unknown projectile\nwhilst at anchor. All crew are safe and accounted for and no environmental impact has\nbeen reported.\nVessels are advised to transit with caution and report any suspicious activity to UKMTO,\nwhilst authorities investigate."
+  },
+  {
+   "number": 233,
+   "type": "Suspicious Activity",
+   "severity": "medium",
+   "date": "5 December 2026",
+   "region": "Fujairah",
+   "lat": 25.1288,
+   "lng": 56.3265,
+   "body": "UKMTO has received a report of an incident 10NM east of Fujairah, UAE. The verified\nreport stated that a Tanker has been involved in a maritime security incident whilst at\nanchor. The condition of the vessel and crew are unknown at present. No\nenvironmental impact has been reported.\nUpdate 001: UKMTO has reclassified this incident as an Attack following a verified report\nfrom military authorities. 3 Crew members have been evacuated to hospital.\nVessels are advised to transit with caution and report any suspicious activity to UKMTO,\nwhilst authorities investigate\nVessels are advised to transit with caution and report any suspicious activity to UKMTO,\nwhilst authorities investigate."
+  },
+  {
+   "number": 232,
+   "type": "Attack",
+   "severity": "high",
+   "date": "5 December 2026",
+   "region": "Uae",
+   "lat": 23.4241,
+   "lng": 53.8478,
+   "body": "UKMTO has received a time-late report of an incident 15NM east of Dibba, UAE. Military\nauthorities have reported that a Tanker was struck by unknown projectile whilst at\nanchor. Condition of the vessel and crew are unknown at present time. No\nenvironmental impact has been reported.\nVessels are advised to transit with caution and report any suspicious activity to UKMTO,\nwhilst authorities investigate."
+  },
+  {
+   "number": 231,
+   "type": "Attack",
+   "severity": "high",
+   "date": "5 December 2026",
+   "region": "Fujairah",
+   "lat": 25.1288,
+   "lng": 56.3265,
+   "body": "UKMTO has received a report of an incident 18NM east of Fujairah, United Arab\nEmirates. The CSO hasreported the Tanker was struck by an unknown projectile which\ncaused a fire, but has since been extinguished. All crew are safe and accounted for and\nno environmental impact has been reported.\nVessels are advised to transit with caution and report any suspicious activity to\nUKMTO, whilst authorities investigate."
+  },
   {
    "number": 230,
    "type": "Attack",
