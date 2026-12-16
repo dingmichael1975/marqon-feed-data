@@ -1,8 +1,8 @@
 {
- "as_of": "2026-11-16",
- "fetched_at": "2026-12-09T22:57:59+00:00",
- "source_url": "https://news.usni.org/2026/11/16/usni-news-fleet-and-marine-tracker-nov-16-2026",
- "image_url": "https://news.usni.org/wp-content/uploads/2026/11/FT_11_16_26.jpg",
+ "as_of": "2026-11-23",
+ "fetched_at": "2026-12-16T18:33:50+00:00",
+ "source_url": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+ "image_url": "https://news.usni.org/wp-content/uploads/2026/11/FT_11_23_26.jpg",
  "count": 6,
  "vessels": [
   {
@@ -17,40 +17,40 @@
    "name": "Theodore Roosevelt CSG",
    "type": "carrier",
    "region": "Western Pacific",
-   "lat": 30.0,
-   "lng": 140.0,
+   "lat": 10.0,
+   "lng": 150.0,
    "status": "deployed"
   },
   {
    "name": "George H.W. Bush CSG",
    "type": "carrier",
    "region": "Mediterranean Sea",
-   "lat": 37.0,
-   "lng": 15.0,
-   "status": "deployed"
-  },
-  {
-   "name": "George Washington CSG",
-   "type": "carrier",
-   "region": "Western Pacific",
    "lat": 35.0,
-   "lng": 135.0,
+   "lng": 15.0,
    "status": "deployed"
   },
   {
    "name": "Boxer ARG",
    "type": "amphib",
    "region": "Western Pacific",
-   "lat": 25.0,
-   "lng": 140.0,
+   "lat": 10.0,
+   "lng": 150.0,
+   "status": "deployed"
+  },
+  {
+   "name": "George Washington CSG",
+   "type": "carrier",
+   "region": "Western Pacific",
+   "lat": 10.0,
+   "lng": 150.0,
    "status": "deployed"
   },
   {
    "name": "Makin Island ARG",
    "type": "amphib",
-   "region": "Western Pacific",
-   "lat": 25.5,
-   "lng": 150.0,
+   "region": "Singapore",
+   "lat": 1.3,
+   "lng": 103.8,
    "status": "deployed"
   }
  ]

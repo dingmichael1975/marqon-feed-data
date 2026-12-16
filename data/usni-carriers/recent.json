@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-12-09T22:58:06+00:00",
+ "generated_at": "2026-12-16T18:33:56+00:00",
  "weeks": [
+  "2026-11-23",
   "2026-11-16",
   "2026-11-09",
   "2026-11-02",
@@ -11,94 +12,29 @@
   "2026-09-28",
   "2026-09-21",
   "2026-09-14",
-  "2026-09-08",
-  "2026-08-31"
+  "2026-09-08"
  ],
  "vessels": [
   {
-   "name": "USS Carl Vinson (CVN-70)",
-   "photo_key": "ves-USS_Carl_Vinson-ed5e78",
+   "name": "USS Theodore Roosevelt (CVN-71)",
+   "photo_key": "ves-USS_Theodore_Roosevelt-440a3b",
    "type": "carrier",
    "track": [
     {
-     "as_of": "2026-08-31",
-     "lat": 10.0,
-     "lng": -130.0
-    }
-   ],
-   "current": {
-    "lat": 10.0,
-    "lng": -130.0,
-    "region": "Pacific Ocean",
-    "status": "deployed"
-   }
-  },
-  {
-   "name": "USS Makin Island (LHD-8)",
-   "photo_key": "ves-USS_Makin_Island-260055",
-   "type": "amphib",
-   "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 10.0,
-     "lng": -130.0
-    }
-   ],
-   "current": {
-    "lat": 10.0,
-    "lng": -130.0,
-    "region": "Pacific Ocean",
-    "status": "deployed"
-   }
-  },
-  {
-   "name": "USS Dwight D. Eisenhower (CVN-69)",
-   "photo_key": "ves-USS_Dwight_D._Eisenhower-02621c",
-   "type": "carrier",
-   "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 40.0,
-     "lng": -10.0
+     "as_of": "2026-09-08",
+     "lat": 34.0,
+     "lng": -120.0
     },
     {
      "as_of": "2026-10-05",
-     "lat": 36.9,
-     "lng": -76.3
-    },
-    {
-     "as_of": "2026-10-26",
-     "lat": 37.0,
-     "lng": -75.0
-    },
-    {
-     "as_of": "2026-11-02",
-     "lat": 36.9,
-     "lng": -76.3
+     "lat": 1.4,
+     "lng": 179.0
     }
    ],
    "current": {
-    "lat": 36.9,
-    "lng": -76.3,
-    "region": "Norfolk, Va.",
-    "status": "homeport"
-   }
-  },
-  {
-   "name": "USS Kearsarge (LHD-3)",
-   "photo_key": "ves-USS_Kearsarge-d1a1a1",
-   "type": "amphib",
-   "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 40.0,
-     "lng": -10.0
-    }
-   ],
-   "current": {
-    "lat": 40.0,
-    "lng": -10.0,
-    "region": "Mediterranean Sea",
+    "lat": 1.4,
+    "lng": 179.0,
+    "region": "Makin Island",
     "status": "deployed"
    }
   },
@@ -107,11 +43,6 @@
    "photo_key": "ves-USS_San_Antonio-bc0617",
    "type": "amphib",
    "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": -20.0,
-     "lng": -60.0
-    },
     {
      "as_of": "2026-09-08",
      "lat": -30.0,
@@ -156,88 +87,10 @@
    }
   },
   {
-   "name": "USS Tripoli (LHA-7)",
-   "photo_key": "ves-USS_Tripoli-51a490",
-   "type": "amphib",
-   "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 33.0,
-     "lng": 129.0
-    },
-    {
-     "as_of": "2026-09-08",
-     "lat": 33.0,
-     "lng": 129.0
-    },
-    {
-     "as_of": "2026-09-14",
-     "lat": 33.5,
-     "lng": 129.7
-    },
-    {
-     "as_of": "2026-09-21",
-     "lat": 32.5,
-     "lng": 129.8
-    },
-    {
-     "as_of": "2026-09-28",
-     "lat": 32.5,
-     "lng": 129.8
-    },
-    {
-     "as_of": "2026-10-05",
-     "lat": 33.3,
-     "lng": 129.8
-    },
-    {
-     "as_of": "2026-10-13",
-     "lat": 33.5,
-     "lng": 129.7
-    },
-    {
-     "as_of": "2026-10-19",
-     "lat": 33.3,
-     "lng": 129.8
-    },
-    {
-     "as_of": "2026-10-26",
-     "lat": 33.0,
-     "lng": 129.0
-    },
-    {
-     "as_of": "2026-11-02",
-     "lat": 33.0,
-     "lng": 129.0
-    },
-    {
-     "as_of": "2026-11-09",
-     "lat": 33.0,
-     "lng": 129.0
-    },
-    {
-     "as_of": "2026-11-16",
-     "lat": 33.5,
-     "lng": 129.7
-    }
-   ],
-   "current": {
-    "lat": 33.5,
-    "lng": 129.7,
-    "region": "Sasebo, Japan",
-    "status": "deployed"
-   }
-  },
-  {
    "name": "George H.W. Bush CSG",
    "photo_key": "ves-USS_George_H.W._Bush-a57ac1",
    "type": "carrier",
    "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 40.0,
-     "lng": 10.0
-    },
     {
      "as_of": "2026-09-08",
      "lat": 35.0,
@@ -287,10 +140,15 @@
      "as_of": "2026-11-16",
      "lat": 37.0,
      "lng": 15.0
+    },
+    {
+     "as_of": "2026-11-23",
+     "lat": 35.0,
+     "lng": 15.0
     }
    ],
    "current": {
-    "lat": 37.0,
+    "lat": 35.0,
     "lng": 15.0,
     "region": "Mediterranean Sea",
     "status": "deployed"
@@ -301,11 +159,6 @@
    "photo_key": "ves-USS_George_Washington-ffbde5",
    "type": "carrier",
    "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 40.0,
-     "lng": 10.0
-    },
     {
      "as_of": "2026-09-08",
      "lat": 35.0,
@@ -355,11 +208,16 @@
      "as_of": "2026-11-16",
      "lat": 35.0,
      "lng": 135.0
+    },
+    {
+     "as_of": "2026-11-23",
+     "lat": 10.0,
+     "lng": 150.0
     }
    ],
    "current": {
-    "lat": 35.0,
-    "lng": 135.0,
+    "lat": 10.0,
+    "lng": 150.0,
     "region": "Western Pacific",
     "status": "deployed"
    }
@@ -369,11 +227,6 @@
    "photo_key": "ves-USS_Boxer-43ea61",
    "type": "amphib",
    "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": 40.0,
-     "lng": 10.0
-    },
     {
      "as_of": "2026-09-08",
      "lat": 35.0,
@@ -423,12 +276,90 @@
      "as_of": "2026-11-16",
      "lat": 25.0,
      "lng": 140.0
+    },
+    {
+     "as_of": "2026-11-23",
+     "lat": 10.0,
+     "lng": 150.0
     }
    ],
    "current": {
-    "lat": 25.0,
-    "lng": 140.0,
+    "lat": 10.0,
+    "lng": 150.0,
     "region": "Western Pacific",
+    "status": "deployed"
+   }
+  },
+  {
+   "name": "USS Tripoli (LHA-7)",
+   "photo_key": "ves-USS_Tripoli-51a490",
+   "type": "amphib",
+   "track": [
+    {
+     "as_of": "2026-09-08",
+     "lat": 33.0,
+     "lng": 129.0
+    },
+    {
+     "as_of": "2026-09-14",
+     "lat": 33.5,
+     "lng": 129.7
+    },
+    {
+     "as_of": "2026-09-21",
+     "lat": 32.5,
+     "lng": 129.8
+    },
+    {
+     "as_of": "2026-09-28",
+     "lat": 32.5,
+     "lng": 129.8
+    },
+    {
+     "as_of": "2026-10-05",
+     "lat": 33.3,
+     "lng": 129.8
+    },
+    {
+     "as_of": "2026-10-13",
+     "lat": 33.5,
+     "lng": 129.7
+    },
+    {
+     "as_of": "2026-10-19",
+     "lat": 33.3,
+     "lng": 129.8
+    },
+    {
+     "as_of": "2026-10-26",
+     "lat": 33.0,
+     "lng": 129.0
+    },
+    {
+     "as_of": "2026-11-02",
+     "lat": 33.0,
+     "lng": 129.0
+    },
+    {
+     "as_of": "2026-11-09",
+     "lat": 33.0,
+     "lng": 129.0
+    },
+    {
+     "as_of": "2026-11-16",
+     "lat": 33.5,
+     "lng": 129.7
+    },
+    {
+     "as_of": "2026-11-23",
+     "lat": 33.5,
+     "lng": 129.7
+    }
+   ],
+   "current": {
+    "lat": 33.5,
+    "lng": 129.7,
+    "region": "Sasebo, Japan",
     "status": "deployed"
    }
   },
@@ -437,11 +368,6 @@
    "photo_key": "ves-USS_Abraham_Lincoln-407f91",
    "type": "carrier",
    "track": [
-    {
-     "as_of": "2026-08-31",
-     "lat": -10.0,
-     "lng": 150.0
-    },
     {
      "as_of": "2026-09-08",
      "lat": 30.0,
@@ -467,29 +393,6 @@
     "lat": 32.5,
     "lng": 135.0,
     "region": "Pacific Ocean",
-    "status": "deployed"
-   }
-  },
-  {
-   "name": "USS Theodore Roosevelt (CVN-71)",
-   "photo_key": "ves-USS_Theodore_Roosevelt-440a3b",
-   "type": "carrier",
-   "track": [
-    {
-     "as_of": "2026-09-08",
-     "lat": 34.0,
-     "lng": -120.0
-    },
-    {
-     "as_of": "2026-10-05",
-     "lat": 1.4,
-     "lng": 179.0
-    }
-   ],
-   "current": {
-    "lat": 1.4,
-    "lng": 179.0,
-    "region": "Makin Island",
     "status": "deployed"
    }
   },
@@ -532,11 +435,16 @@
      "as_of": "2026-11-16",
      "lat": 30.0,
      "lng": 140.0
+    },
+    {
+     "as_of": "2026-11-23",
+     "lat": 10.0,
+     "lng": 150.0
     }
    ],
    "current": {
-    "lat": 30.0,
-    "lng": 140.0,
+    "lat": 10.0,
+    "lng": 150.0,
     "region": "Western Pacific",
     "status": "deployed"
    }
@@ -577,6 +485,34 @@
     "lng": 138.0,
     "region": "Western Pacific",
     "status": "deployed"
+   }
+  },
+  {
+   "name": "USS Dwight D. Eisenhower (CVN-69)",
+   "photo_key": "ves-USS_Dwight_D._Eisenhower-02621c",
+   "type": "carrier",
+   "track": [
+    {
+     "as_of": "2026-10-05",
+     "lat": 36.9,
+     "lng": -76.3
+    },
+    {
+     "as_of": "2026-10-26",
+     "lat": 37.0,
+     "lng": -75.0
+    },
+    {
+     "as_of": "2026-11-02",
+     "lat": 36.9,
+     "lng": -76.3
+    }
+   ],
+   "current": {
+    "lat": 36.9,
+    "lng": -76.3,
+    "region": "Norfolk, Va.",
+    "status": "homeport"
    }
   },
   {
@@ -685,12 +621,17 @@
      "as_of": "2026-11-16",
      "lat": 25.5,
      "lng": 150.0
+    },
+    {
+     "as_of": "2026-11-23",
+     "lat": 1.3,
+     "lng": 103.8
     }
    ],
    "current": {
-    "lat": 25.5,
-    "lng": 150.0,
-    "region": "Western Pacific",
+    "lat": 1.3,
+    "lng": 103.8,
+    "region": "Singapore",
     "status": "deployed"
    }
   },
