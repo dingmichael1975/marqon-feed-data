@@ -1,0 +1,57 @@
+{
+ "as_of": "2026-11-30",
+ "fetched_at": "2026-12-23T15:23:56+00:00",
+ "source_url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+ "image_url": "https://news.usni.org/wp-content/uploads/2026/11/FT_11_30_26-1.jpg",
+ "count": 6,
+ "vessels": [
+  {
+   "name": "Theodore Roosevelt CSG",
+   "type": "carrier",
+   "region": "Persian Gulf",
+   "lat": 25.0,
+   "lng": 55.0,
+   "status": "deployed"
+  },
+  {
+   "name": "George H.W. Bush CSG",
+   "type": "carrier",
+   "region": "Persian Gulf",
+   "lat": 25.0,
+   "lng": 55.0,
+   "status": "deployed"
+  },
+  {
+   "name": "Boxer ARG",
+   "type": "amphib",
+   "region": "Persian Gulf",
+   "lat": 25.0,
+   "lng": 55.0,
+   "status": "deployed"
+  },
+  {
+   "name": "USS Tripoli (LHA-7)",
+   "type": "amphib",
+   "region": "Sasebo, Japan",
+   "lat": 32.5,
+   "lng": 129.8,
+   "status": "deployed"
+  },
+  {
+   "name": "Makin Island ARG",
+   "type": "amphib",
+   "region": "Pacific Ocean",
+   "lat": 10.0,
+   "lng": 150.0,
+   "status": "deployed"
+  },
+  {
+   "name": "George Washington CSG",
+   "type": "carrier",
+   "region": "Pacific Ocean",
+   "lat": 10.0,
+   "lng": 150.0,
+   "status": "deployed"
+  }
+ ]
+}
