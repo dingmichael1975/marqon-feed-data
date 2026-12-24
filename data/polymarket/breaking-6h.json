@@ -1,54 +1,5 @@
 {
- "generated_at": "2026-12-24T02:21:53+00:00",
- "count": 3,
- "markets": [
-  {
-   "id": "7729422",
-   "question": "Will Bitcoin reach $50,000 in December?",
-   "slug": "will-bitcoin-reach-50k-in-december-2026-from-december-10",
-   "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
-   "yes_price": 0.465,
-   "volume_24h": 80695.818498,
-   "volume": 434804.729774,
-   "end_date": "2027-01-01T05:00:00Z",
-   "lat": 37.7749,
-   "lng": -122.4194,
-   "region": "Bitcoin (SF proxy)",
-   "category": "",
-   "yes_price_6h_ago": 0.435,
-   "delta_6h": 0.03
-  },
-  {
-   "id": "7957367",
-   "question": "Will Bitcoin reach $50,000 December 21-27?",
-   "slug": "will-bitcoin-reach-50k-december-21-27-2026",
-   "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-21-27-2026",
-   "yes_price": 0.265,
-   "volume_24h": 65570.922124,
-   "volume": 145788.090816,
-   "end_date": "2026-12-28T05:00:00Z",
-   "lat": 37.7749,
-   "lng": -122.4194,
-   "region": "Bitcoin (SF proxy)",
-   "category": "",
-   "yes_price_6h_ago": 0.245,
-   "delta_6h": 0.02
-  },
-  {
-   "id": "1339768",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-   "yes_price": 0.1085,
-   "volume_24h": 260573.211616,
-   "volume": 8514281.265656,
-   "end_date": "2027-01-01T05:00:00Z",
-   "lat": 37.7749,
-   "lng": -122.4194,
-   "region": "Bitcoin (SF proxy)",
-   "category": "",
-   "yes_price_6h_ago": 0.1225,
-   "delta_6h": -0.014
-  }
- ]
+ "generated_at": "2026-12-24T10:04:05+00:00",
+ "count": 0,
+ "markets": []
 }
